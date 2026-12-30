@@ -47,7 +47,7 @@ brow navigate -s 1 "https://accounts.google.com"
 brow session delete 1
 ```
 
-Your login is saved in `~/.brow/profiles/personal/` -you won't need to sign in again.
+Your login is saved in `~/.brow/profiles/personal/`. You won't need to sign in again.
 
 ### Step 2: Ask Claude Code to search
 
@@ -121,42 +121,42 @@ brow session delete <id>
 ### Navigation
 
 ```bash
-brow -s <id> navigate <url>
-brow -s <id> wait <selector>
-brow -s <id> wait --load
+brow navigate -s <id> <url>
+brow wait -s <id> --selector <selector>
+brow wait -s <id> --load
 ```
 
 ### Observation
 
 ```bash
-brow -s <id> snapshot [--search <regex>] [--locator <selector>]
-brow -s <id> screenshot [--full] [--path <file>]
-brow -s <id> html [--locator <selector>] [--search <regex>]
-brow -s <id> logs [--search <regex>] [--count <n>]
-brow -s <id> url
+brow snapshot -s <id> [--search <regex>] [--locator <selector>]
+brow screenshot -s <id> [--full] [--path <file>]
+brow html -s <id> [--locator <selector>] [--search <regex>]
+brow logs -s <id> [--search <regex>] [--count <n>]
+brow url -s <id>
 ```
 
 ### Interaction
 
 ```bash
-brow -s <id> click <selector>
-brow -s <id> fill <selector> <value>
-brow -s <id> type <text>
-brow -s <id> key <key>            # Enter, Tab, Meta+a
-brow -s <id> hover <selector>
-brow -s <id> scroll <pixels>
-brow -s <id> scroll-to <selector>
-brow -s <id> drag <from> <to>
-brow -s <id> upload <selector> <filepath>
+brow click -s <id> <selector>
+brow fill -s <id> <selector> <value>
+brow type -s <id> <text>
+brow key -s <id> <key>            # Enter, Tab, Meta+a
+brow hover -s <id> <selector>
+brow scroll -s <id> --pixels <pixels>
+brow scroll-to -s <id> <selector>
+brow drag -s <id> <from> <to>
+brow upload -s <id> <selector> <filepath>
 ```
 
 ### Pages
 
 ```bash
-brow -s <id> page list
-brow -s <id> page new [url]
-brow -s <id> page close [index]
-brow -s <id> page switch <index>
+brow page list -s <id>
+brow page new -s <id> [url]
+brow page close -s <id> [--index <index>]
+brow page switch -s <id> <index>
 ```
 
 ### Profiles & State
